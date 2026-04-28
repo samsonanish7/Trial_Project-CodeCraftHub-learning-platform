@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodeCraftHub
 
 CodeCraftHub is a simple beginner-friendly REST API project built with **Python** and **Flask**. It helps developers track courses they want to learn by allowing them to create, read, update, and delete course records using HTTP requests. This project stores data in a local JSON file instead of using a database, which makes it easier for beginners to focus on learning the basics of REST APIs. [cite:72][cite:83]
@@ -50,3 +51,7 @@ codecrafthub/
 - `file_handler.py` - Helper file for reading and writing `courses.json`
 - `courses.json` - Stores all course data
 - `requirements.txt` - Lists Python package dependen
+=======
+# Trial_Project-CodeCraftHub-learning-platform
+This describes a beginner backend project where you build a small REST API that can create, read, update, and delete records without using MySQL or MongoDB; instead, the data is saved in a local JSON file on disk.
+>>>>>>> 102207d80488707e2b73d73e34c5aeabffe1a372
