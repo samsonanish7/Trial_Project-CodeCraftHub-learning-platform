@@ -1,0 +1,52 @@
+{
+    "courses": [
+        {
+            "id": 2,
+            "name": "Electrical Engineering Basics",
+            "description": "Basics of EEE",
+            "target_date": "2026-07-20",
+            "status": "In Progress",
+            "created_at": "2026-04-28T09:38:22.577527Z"
+        },
+        {
+            "id": 3,
+            "name": "Flask Basics",
+            "description": "Learn CRUD with Flask",
+            "target_date": "2026-05-20",
+            "status": "Not Started",
+            "created_at": "2026-04-28T09:44:29.222505Z"
+        },
+        {
+            "id": 4,
+            "name": "Flask REST API Basics",
+            "description": "Learn how to build CRUD APIs using Flask",
+            "target_date": "2026-05-10",
+            "status": "Not Started",
+            "created_at": "2026-04-28T09:45:11.954019Z"
+        },
+        {
+            "id": 5,
+            "name": "Python for Web Development",
+            "description": "Understand Python fundamentals for backend development",
+            "target_date": "2026-05-15",
+            "status": "In Progress",
+            "created_at": "2026-04-28T09:45:20.865714Z"
+        },
+        {
+            "id": 6,
+            "name": "REST API Design",
+            "description": "Learn endpoints, methods, status codes, and JSON responses",
+            "target_date": "2026-05-20",
+            "status": "Completed",
+            "created_at": "2026-04-28T09:45:28.821460Z"
+        },
+        {
+            "id": 7,
+            "name": "Testing APIs with curl",
+            "description": "Learn how to test GET, POST, PUT, and DELETE endpoints",
+            "target_date": "2026-05-30",
+            "status": "In Progress",
+            "created_at": "2026-04-28T09:45:35.050901Z"
+        }
+    ]
+}
